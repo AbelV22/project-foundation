@@ -1,13 +1,13 @@
 {
     "ticker": {
-        "current_price": 160542,
+        "current_price": 160868,
         "median_today": 161085,
-        "delta_value": 542,
-        "delta_percent": 0.34,
-        "direction": "up",
+        "delta_value": -217,
+        "delta_percent": -0.13,
+        "direction": "down",
         "volume": 49,
         "volatility": 8755,
-        "volatility_7d_pct": 0.24,
+        "volatility_7d_pct": 0.31,
         "tendencia_7d_pct": 0.68,
         "tendencia_14d_pct": 0.68,
         "soporte": 143000,
@@ -277,7 +277,8 @@
             "2026-12-06",
             "2026-12-07",
             "2026-12-08",
-            "2026-12-09"
+            "2026-12-09",
+            "2026-12-10"
         ],
         "history_prices": [
             166147,
@@ -541,6 +542,7 @@
             160000,
             160000,
             160000,
+            161085,
             161085
         ],
         "history_sma_7": [
@@ -805,7 +807,8 @@
             159972,
             159986,
             160000,
-            160155
+            160155,
+            160310
         ],
         "history_sma_14": [
             166147,
@@ -1069,7 +1072,8 @@
             160017,
             160017,
             160017,
-            160056
+            160056,
+            160134
         ],
         "history_sma_30": [
             166147,
@@ -1333,7 +1337,8 @@
             159199,
             159266,
             159332,
-            159372
+            159372,
+            159411
         ],
         "price_by_day_descanso": {
             "JUEVES IMPAR": 165741,
@@ -1351,7 +1356,7 @@
     "market_depth": {
         "cheapest_offers": [
             {
-                "id": 335287413,
+                "id": 754255905,
                 "fuente": "GARCIA_BCN",
                 "referencia": "1b15e9f7",
                 "dia": "VIERNES IMPAR",
@@ -1363,7 +1368,7 @@
                 "raw": "LICENCIA TAXI VIERNES IMPAR | 143000 € | SIN VEHICULO"
             },
             {
-                "id": 273897343,
+                "id": 842921917,
                 "fuente": "STAC",
                 "referencia": "1074",
                 "dia": "JUEVES IMPAR",
@@ -1375,7 +1380,7 @@
                 "raw": "Referencia: 1074 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 145.000€ | + INFORMACIÓN"
             },
             {
-                "id": 713373376,
+                "id": 638678961,
                 "fuente": "SOLANO",
                 "referencia": "77dd3e3b",
                 "dia": "MIERCOLES PAR",
@@ -1387,7 +1392,7 @@
                 "raw": "Ref:  | 39486 | DIA DE FIESTA:  | MIERCOLES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-MIERCOLES PAR-DACIA JOGGER G.GL...."
             },
             {
-                "id": 202616687,
+                "id": 919946527,
                 "fuente": "STAC",
                 "referencia": "1071",
                 "dia": "VIERNES IMPAR",
@@ -1399,7 +1404,7 @@
                 "raw": "Referencia: 1071 VIERNES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato / Incluye todo el equipo (taxímetro, módulo y equipo ..."
             },
             {
-                "id": 754379626,
+                "id": 200127655,
                 "fuente": "STAC",
                 "referencia": "1056",
                 "dia": "VIERNES IMPAR",
@@ -1413,7 +1418,7 @@
         ],
         "all_offers": [
             {
-                "id": 335287413,
+                "id": 754255905,
                 "fuente": "GARCIA_BCN",
                 "referencia": "1b15e9f7",
                 "dia": "VIERNES IMPAR",
@@ -1425,7 +1430,7 @@
                 "raw": "LICENCIA TAXI VIERNES IMPAR | 143000 € | SIN VEHICULO"
             },
             {
-                "id": 273897343,
+                "id": 842921917,
                 "fuente": "STAC",
                 "referencia": "1074",
                 "dia": "JUEVES IMPAR",
@@ -1437,7 +1442,7 @@
                 "raw": "Referencia: 1074 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 145.000€ | + INFORMACIÓN"
             },
             {
-                "id": 713373376,
+                "id": 638678961,
                 "fuente": "SOLANO",
                 "referencia": "77dd3e3b",
                 "dia": "MIERCOLES PAR",
@@ -1449,7 +1454,7 @@
                 "raw": "Ref:  | 39486 | DIA DE FIESTA:  | MIERCOLES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-MIERCOLES PAR-DACIA JOGGER G.GL...."
             },
             {
-                "id": 202616687,
+                "id": 919946527,
                 "fuente": "STAC",
                 "referencia": "1071",
                 "dia": "VIERNES IMPAR",
@@ -1461,7 +1466,7 @@
                 "raw": "Referencia: 1071 VIERNES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato / Incluye todo el equipo (taxímetro, módulo y equipo ..."
             },
             {
-                "id": 754379626,
+                "id": 200127655,
                 "fuente": "STAC",
                 "referencia": "1056",
                 "dia": "VIERNES IMPAR",
@@ -1473,7 +1478,7 @@
                 "raw": "Referencia: 1056 VIERNES IMPAR |  | Se vende licencia con vehículo Dacia Jogger Gasolina/GLP y cambio MANUAL con 3 años de antigüedad y 280000km. Disp..."
             },
             {
-                "id": 898211027,
+                "id": 296667664,
                 "fuente": "STAC",
                 "referencia": "1063",
                 "dia": "VIERNES PAR",
@@ -1485,7 +1490,7 @@
                 "raw": "Referencia: 1063 VIERNES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 150.000€ | + INFORMACIÓN"
             },
             {
-                "id": 327591667,
+                "id": 873594075,
                 "fuente": "STAC",
                 "referencia": "1069",
                 "dia": "VIERNES IMPAR",
@@ -1497,7 +1502,7 @@
                 "raw": "Referencia: 1069 VIERNES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 150.000€ | + INFORMACIÓN"
             },
             {
-                "id": 527959804,
+                "id": 896186247,
                 "fuente": "STAC",
                 "referencia": "1030",
                 "dia": "JUEVES PAR",
@@ -1509,7 +1514,7 @@
                 "raw": "Referencia: 1030 JUEVES PAR |  | Se vende licencia con vehículo Dacia Jogger Gasolina/GLP, cambio MANUAL, en GARANTIA hasta marzo 2027 con 2 años de a..."
             },
             {
-                "id": 213989874,
+                "id": 679926418,
                 "fuente": "SOLANO",
                 "referencia": "e834a19f",
                 "dia": "MIERCOLES IMPAR",
@@ -1521,7 +1526,7 @@
                 "raw": "Ref:  | 39528 | DIA DE FIESTA:  | MIERCOLES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-MIERCOLES IMPAR-SIN COCHE | Pr..."
             },
             {
-                "id": 29126136,
+                "id": 445114808,
                 "fuente": "SOLANO",
                 "referencia": "a22fe9d9",
                 "dia": "MIERCOLES PAR",
@@ -1533,7 +1538,7 @@
                 "raw": "Ref:  | 39567 | DIA DE FIESTA:  | MIERCOLES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-MIERCOLES PAR-SIN COCHE-DISPONIB..."
             },
             {
-                "id": 438331625,
+                "id": 894055275,
                 "fuente": "SOLANO",
                 "referencia": "6547333a",
                 "dia": "LUNES PAR",
@@ -1545,7 +1550,7 @@
                 "raw": "Ref:  | 39544 | DIA DE FIESTA:  | LUNES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA- LUNES PAR-SIN COCHE | LICENCIA RESE..."
             },
             {
-                "id": 96025521,
+                "id": 407564851,
                 "fuente": "STAC",
                 "referencia": "1084",
                 "dia": "VIERNES IMPAR",
@@ -1557,7 +1562,7 @@
                 "raw": "Referencia: 1084 VIERNES IMPAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN Híbrido, cambio automático con 5 años de antigüedad y 379000km..."
             },
             {
-                "id": 311278994,
+                "id": 413760140,
                 "fuente": "STAC",
                 "referencia": "1035",
                 "dia": "VIERNES PAR",
@@ -1569,7 +1574,7 @@
                 "raw": "Referencia: 1035 VIERNES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 155.000€ | + INFORMACIÓN"
             },
             {
-                "id": 120717641,
+                "id": 154790699,
                 "fuente": "STAC",
                 "referencia": "1087",
                 "dia": "VIERNES IMPAR",
@@ -1581,7 +1586,7 @@
                 "raw": "Referencia: 1087 VIERNES IMPAR |  | Se vende licencia con vehículo SsangYong TRIVOLI-XLV con 3 años de antigüedad y 200000km. Disponibilidad: De inmed..."
             },
             {
-                "id": 87760050,
+                "id": 504200777,
                 "fuente": "STAC",
                 "referencia": "1051",
                 "dia": "JUEVES PAR",
@@ -1593,7 +1598,7 @@
                 "raw": "Referencia: 1051 JUEVES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 156.000€ | + INFORMACIÓN"
             },
             {
-                "id": 887397462,
+                "id": 585203702,
                 "fuente": "SOLANO",
                 "referencia": "8366efb8",
                 "dia": "VIERNES IMPAR",
@@ -1605,7 +1610,7 @@
                 "raw": "Ref:  | 39557 | DIA DE FIESTA:  | VIERNES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-VIERNES IMPAR-TOYOTA COROLLA SED..."
             },
             {
-                "id": 864932125,
+                "id": 854762986,
                 "fuente": "STAC",
                 "referencia": "1028",
                 "dia": "MARTES PAR",
@@ -1617,7 +1622,7 @@
                 "raw": "Referencia: 1028 MARTES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 158.000€ | + INFORMACIÓN"
             },
             {
-                "id": 604005393,
+                "id": 673516589,
                 "fuente": "SOLANO",
                 "referencia": "8d894f95",
                 "dia": "MARTES IMPAR",
@@ -1629,7 +1634,7 @@
                 "raw": "Ref:  | 39513 | DIA DE FIESTA:  | MARTES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI VENTA BARCELONA-MARTES IMPAR-TOYOTA COROLLA TOURING ..."
             },
             {
-                "id": 577698874,
+                "id": 980966472,
                 "fuente": "SOLANO",
                 "referencia": "9299e6d1",
                 "dia": "JUEVES IMPAR",
@@ -1641,7 +1646,7 @@
                 "raw": "Ref:  | 39546 | DIA DE FIESTA:  | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-JUEVES IMPAR-TOYOTA CAMRY DE NOV 2019-335.000 KM..."
             },
             {
-                "id": 339093405,
+                "id": 466505807,
                 "fuente": "GARCIA_BCN",
                 "referencia": "55c5c6e6",
                 "dia": "MARTES PAR",
@@ -1653,7 +1658,7 @@
                 "raw": "LICENCIA TAXI MARTES PAR | 178000 € | TESLA MODEL 3 DEL AÑO 2021"
             },
             {
-                "id": 951061971,
+                "id": 170184910,
                 "fuente": "STAC",
                 "referencia": "1034",
                 "dia": "VIERNES PAR",
@@ -1665,7 +1670,7 @@
                 "raw": "Referencia: 1034 VIERNES PAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN Híbrido, cambio automático con 2 años de antigüedad y 100000km. ..."
             },
             {
-                "id": 444764359,
+                "id": 297744491,
                 "fuente": "STAC",
                 "referencia": "1044",
                 "dia": "LUNES IMPAR",
@@ -1677,7 +1682,7 @@
                 "raw": "Referencia: 1044 LUNES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 160.000€ | + INFORMACIÓN"
             },
             {
-                "id": 550609063,
+                "id": 549287575,
                 "fuente": "STAC",
                 "referencia": "1047",
                 "dia": "MIERCOLES PAR",
@@ -1689,7 +1694,7 @@
                 "raw": "Referencia: 1047 MIÉRCOLES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 160.000€ | + INFORMACIÓN"
             },
             {
-                "id": 826901395,
+                "id": 826107761,
                 "fuente": "STAC",
                 "referencia": "1086",
                 "dia": "MARTES PAR",
@@ -1701,7 +1706,7 @@
                 "raw": "Referencia: 1086 MARTES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 160.000€ | + INFORMACIÓN"
             },
             {
-                "id": 564939239,
+                "id": 106962126,
                 "fuente": "STAC",
                 "referencia": "1003",
                 "dia": "VIERNES PAR",
@@ -1713,7 +1718,7 @@
                 "raw": "Referencia: 1003 VIERNES PAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN Híbrido, cambio automático con 4 años de antigüedad y 260000km. ..."
             },
             {
-                "id": 514871537,
+                "id": 22962667,
                 "fuente": "STAC",
                 "referencia": "1076",
                 "dia": "JUEVES PAR",
@@ -1725,7 +1730,7 @@
                 "raw": "Referencia: 1076 JUEVES PAR |  | Se vende licencia con vehículo Toyota Corolla Touring Híbrido, cambio automático con 2 años de antigüedad y 80000km. ..."
             },
             {
-                "id": 284713047,
+                "id": 918674228,
                 "fuente": "STAC",
                 "referencia": "992",
                 "dia": "VIERNES IMPAR",
@@ -1737,7 +1742,7 @@
                 "raw": "Referencia: 992 VIERNES IMPAR |  | Se vende licencia con vehículo VOLKSWAGEN CADDY TDI 122CV cambio AUTOMÁTICO Adaptada PMR con 3.5 años de antigüedad..."
             },
             {
-                "id": 984193705,
+                "id": 237448551,
                 "fuente": "SOLANO",
                 "referencia": "d2ede847",
                 "dia": "LUNES PAR",
@@ -1749,7 +1754,7 @@
                 "raw": "Ref:  | 39509 | DIA DE FIESTA:  | LUNES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-LUNES PAR-TOYOTA COROLLA SEDÁN DE JU..."
             },
             {
-                "id": 313327269,
+                "id": 528543574,
                 "fuente": "GARCIA_BCN",
                 "referencia": "a63610cc",
                 "dia": "MARTES IMPAR",
@@ -1761,7 +1766,7 @@
                 "raw": "LICENCIA TAXI MARTES IMPAR | 178000 € | TOYOTA COROLLA SEDAN DEL AÑO 2023 CON 137000KM"
             },
             {
-                "id": 450345546,
+                "id": 590425013,
                 "fuente": "STAC",
                 "referencia": "1012",
                 "dia": "MARTES PAR",
@@ -1773,7 +1778,7 @@
                 "raw": "Referencia: 1012 MARTES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 165.000€ | + INFORMACIÓN"
             },
             {
-                "id": 193215018,
+                "id": 803688440,
                 "fuente": "STAC",
                 "referencia": "981",
                 "dia": "JUEVES IMPAR",
@@ -1785,7 +1790,7 @@
                 "raw": "Referencia: 981 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato. Incluye 122 | Precio: 165.000€ | + INFORMACIÓN"
             },
             {
-                "id": 78228219,
+                "id": 652909022,
                 "fuente": "STAC",
                 "referencia": "1083",
                 "dia": "MIERCOLES PAR",
@@ -1797,7 +1802,7 @@
                 "raw": "Referencia: 1083 MIÉRCOLES PAR |  | Se vende licencia sin vehículo. Disponibilidad: A partir de finales de ENERO | Precio: 165.000€ | + INFORMACIÓN"
             },
             {
-                "id": 466019950,
+                "id": 639536185,
                 "fuente": "STAC",
                 "referencia": "1054",
                 "dia": "MIERCOLES IMPAR",
@@ -1809,7 +1814,7 @@
                 "raw": "Referencia: 1054 MIÉRCOLES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: A partir de FEBRERO | Precio: 165.000€ | + INFORMACIÓN"
             },
             {
-                "id": 784940795,
+                "id": 447551922,
                 "fuente": "STAC",
                 "referencia": "993",
                 "dia": "MIERCOLES IMPAR",
@@ -1821,7 +1826,7 @@
                 "raw": "Referencia: 993 MIERCOLES IMPAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN con 4 años de antigüedad y 240000km. Disponibilidad: De inmed..."
             },
             {
-                "id": 484920999,
+                "id": 277203039,
                 "fuente": "STAC",
                 "referencia": "1053",
                 "dia": "JUEVES IMPAR",
@@ -1833,7 +1838,7 @@
                 "raw": "Referencia: 1053 JUEVES IMPAR |  | Se vende licencia con vehículo Toyota Prius Plus Híbrido, cambio automático con 5 años de antigüedad y 510000km. Di..."
             },
             {
-                "id": 938969578,
+                "id": 935475475,
                 "fuente": "STAC",
                 "referencia": "1041",
                 "dia": "MARTES IMPAR",
@@ -1845,7 +1850,7 @@
                 "raw": "Referencia: 1041 MARTES IMPAR |  | Se vende licencia con vehículo Dacia Jogger Híbrido, cambio automático con 2 años de antigüedad y 76000km. Disponib..."
             },
             {
-                "id": 105051352,
+                "id": 399740300,
                 "fuente": "STAC",
                 "referencia": "1077",
                 "dia": "MARTES IMPAR",
@@ -1857,7 +1862,7 @@
                 "raw": "Referencia: 1077 MARTES IMPAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN Híbrido, cambio automático con 3 años de antigüedad y 139000km...."
             },
             {
-                "id": 681066918,
+                "id": 681062555,
                 "fuente": "STAC",
                 "referencia": "1072",
                 "dia": "VIERNES IMPAR",
@@ -1869,7 +1874,7 @@
                 "raw": "Referencia: 1072 VIERNES IMPAR |  | Se vende licencia con vehículo SsangYong TRIVOLI-XLV Gasolina/GLP y cambio AUTOMÁTICO con 4 años de antigüedad y 2..."
             },
             {
-                "id": 701768048,
+                "id": 261824425,
                 "fuente": "STAC",
                 "referencia": "966",
                 "dia": "JUEVES IMPAR",
@@ -1881,7 +1886,7 @@
                 "raw": "Referencia: 966 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 167.000€ | + INFORMACIÓN"
             },
             {
-                "id": 784831464,
+                "id": 588950574,
                 "fuente": "STAC",
                 "referencia": "980",
                 "dia": "JUEVES IMPAR",
@@ -1893,7 +1898,7 @@
                 "raw": "Referencia: 980 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 168.000€ | + INFORMACIÓN"
             },
             {
-                "id": 802918152,
+                "id": 712073272,
                 "fuente": "STAC",
                 "referencia": "1049",
                 "dia": "MARTES IMPAR",
@@ -1905,7 +1910,7 @@
                 "raw": "Referencia: 1049 MARTES IMPAR |  | Se vende licencia con vehículo Dacia Jogger Híbrido, cambio automático con 2 años de antigüedad y 194000km. Disponi..."
             },
             {
-                "id": 784846713,
+                "id": 765020445,
                 "fuente": "STAC",
                 "referencia": "1036",
                 "dia": "VIERNES IMPAR",
@@ -1917,7 +1922,7 @@
                 "raw": "Referencia: 1036 VIERNES IMPAR |  | Se vende licencia con vehículo VOLKSWAGEN CADDY TDI, cambio AUTOMÁTICO, adaptada a PMR con 3 años de antigüedad y ..."
             },
             {
-                "id": 495648169,
+                "id": 464134013,
                 "fuente": "STAC",
                 "referencia": "962",
                 "dia": "MIERCOLES IMPAR",
@@ -1929,7 +1934,7 @@
                 "raw": "Referencia: 962 MIÉRCOLES IMPAR |  | Se vende licencia con vehículo Dacia Jogger Gasolina/GLP i cambio manual con 3 años de antigüedad y 170000km. Dis..."
             },
             {
-                "id": 876575356,
+                "id": 77228284,
                 "fuente": "STAC",
                 "referencia": "1004",
                 "dia": "MARTES PAR",
@@ -1941,7 +1946,7 @@
                 "raw": "Referencia: 1004 MARTES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 170.000€ | + INFORMACIÓN"
             },
             {
-                "id": 857536425,
+                "id": 423492367,
                 "fuente": "SOLANO",
                 "referencia": "c0e3db78",
                 "dia": "JUEVES IMPAR",
@@ -1953,7 +1958,7 @@
                 "raw": "Ref:  | 39515 | DIA DE FIESTA:  | JUEVES IMPAR | LICENCIA TAXI VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-JUEVES IMPAR- LICENCIA P.M.R -CADDY ..."
             },
             {
-                "id": 558501673,
+                "id": 573567865,
                 "fuente": "SOLANO",
                 "referencia": "b4cb3e9e",
                 "dia": "MARTES IMPAR",
@@ -1965,7 +1970,7 @@
                 "raw": "Ref:  | 39497 | DIA DE FIESTA:  | MARTES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-MARTES IMPAR-COROLLA SEDÁN DE ABR..."
             },
             {
-                "id": 50629825,
+                "id": 975383689,
                 "fuente": "STAC",
                 "referencia": "1039",
                 "dia": "JUEVES PAR",
@@ -1977,7 +1982,7 @@
                 "raw": "Referencia: 1039 JUEVES PAR |  | Se vende licencia con vehículo VOLKSWAGEN CADDY 2025 Híbrido, cambio automático, NUEVA A ESTRENAR, 6 PLAZAS (DURANTE ..."
             },
             {
-                "id": 22929526,
+                "id": 744357367,
                 "fuente": "STAC",
                 "referencia": "734",
                 "dia": "LUNES IMPAR",
@@ -1989,7 +1994,7 @@
                 "raw": "Referencia: 734 LUNES IMPAR |  | Se vende licencia con vehículo TESLA model3 MODEL 3 con 1.5 años de antigüedad y 81000km. Disponibilidad: De inmediat..."
             },
             {
-                "id": 82696443,
+                "id": 716863235,
                 "fuente": "STAC",
                 "referencia": "1088",
                 "dia": "JUEVES PAR",
@@ -2032,6 +2037,6 @@
         ],
         "outliers_eliminados": 1
     },
-    "updated_at": "09/12/2026 22:54",
+    "updated_at": "10/12/2026 04:57",
     "version": "2.0"
 }
