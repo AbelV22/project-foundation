@@ -1,18 +1,18 @@
 {
     "ticker": {
-        "current_price": 159431,
+        "current_price": 159409,
         "median_today": 159365,
-        "delta_value": -154,
-        "delta_percent": -0.1,
+        "delta_value": -176,
+        "delta_percent": -0.11,
         "direction": "down",
-        "volume": 3,
-        "volatility": 11164,
+        "volume": 51,
+        "volatility": 7764,
         "volatility_7d_pct": 0.15,
         "tendencia_7d_pct": -0.4,
         "tendencia_14d_pct": -1.07,
         "soporte": 143000,
         "resistencia": 183729,
-        "sources_count": 1
+        "sources_count": 3
     },
     "charts": {
         "history_dates": [
@@ -1401,15 +1401,45 @@
             159996
         ],
         "price_by_day_descanso": {
-            "MARTES IMPAR": 164339,
-            "MARTES PAR": 159365,
-            "VIERNES IMPAR": 143000
+            "JUEVES IMPAR": 158911,
+            "JUEVES PAR": 156000,
+            "LUNES PAR": 163269,
+            "MARTES IMPAR": 165918,
+            "MARTES PAR": 160000,
+            "MIERCOLES IMPAR": 165000,
+            "MIERCOLES PAR": 156989,
+            "VIERNES IMPAR": 154481,
+            "VIERNES PAR": 155000
         }
     },
     "market_depth": {
         "cheapest_offers": [
             {
-                "id": 851551153,
+                "id": 387129521,
+                "fuente": "SOLANO",
+                "referencia": "4542e3bc",
+                "dia": "JUEVES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 143000,
+                "valor_coche": 0,
+                "precio_neto": 143000,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39620 | DIA DE FIESTA:  | JUEVES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCA TAXI EN VENTA BARCELONA- JUEVES IMPAR- SIN COCHE | Precio:..."
+            },
+            {
+                "id": 568896851,
+                "fuente": "SOLANO",
+                "referencia": "d033b34a",
+                "dia": "VIERNES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 143000,
+                "valor_coche": 0,
+                "precio_neto": 143000,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39608 | DIA DE FIESTA:  | LICENCIA TAXI EN VENTA BARCELONA | LICENCA TAXI EN VENTA BARCELONA- VIERNES IMPAR- SIN COCHE | Precio:  | 143.000 | ..."
+            },
+            {
+                "id": 519369007,
                 "fuente": "GARCIA_BCN",
                 "referencia": "1b15e9f7",
                 "dia": "VIERNES IMPAR",
@@ -1421,33 +1451,57 @@
                 "raw": "LICENCIA TAXI VIERNES IMPAR | 143000 € | SIN VEHICULO"
             },
             {
-                "id": 395988671,
-                "fuente": "GARCIA_BCN",
-                "referencia": "55c5c6e6",
-                "dia": "MARTES PAR",
-                "modelo": "TESLA MODEL 3",
-                "precio_total": 178000,
-                "valor_coche": 18635,
-                "precio_neto": 159365,
-                "url": "https://asesoriagarciabcn.com/compra-y-venta-de-licencias-de-taxi-en-barcelona/",
-                "raw": "LICENCIA TAXI MARTES PAR | 178000 € | TESLA MODEL 3 DEL AÑO 2021"
+                "id": 867049148,
+                "fuente": "STAC",
+                "referencia": "1074",
+                "dia": "JUEVES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 145000,
+                "valor_coche": 0,
+                "precio_neto": 145000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1074 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 145.000€ | RESERVADA"
             },
             {
-                "id": 196963438,
-                "fuente": "GARCIA_BCN",
-                "referencia": "a63610cc",
-                "dia": "MARTES IMPAR",
-                "modelo": "TOYOTA COROLLA",
-                "precio_total": 178000,
-                "valor_coche": 13661,
-                "precio_neto": 164339,
-                "url": "https://asesoriagarciabcn.com/compra-y-venta-de-licencias-de-taxi-en-barcelona/",
-                "raw": "LICENCIA TAXI MARTES IMPAR | 178000 € | TOYOTA COROLLA SEDAN DEL AÑO 2023 CON 137000KM"
+                "id": 973238405,
+                "fuente": "STAC",
+                "referencia": "1031",
+                "dia": "VIERNES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 148000,
+                "valor_coche": 0,
+                "precio_neto": 148000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1031 VIERNES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 148.000€ | + INFORMACIÓN"
             }
         ],
         "all_offers": [
             {
-                "id": 851551153,
+                "id": 387129521,
+                "fuente": "SOLANO",
+                "referencia": "4542e3bc",
+                "dia": "JUEVES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 143000,
+                "valor_coche": 0,
+                "precio_neto": 143000,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39620 | DIA DE FIESTA:  | JUEVES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCA TAXI EN VENTA BARCELONA- JUEVES IMPAR- SIN COCHE | Precio:..."
+            },
+            {
+                "id": 568896851,
+                "fuente": "SOLANO",
+                "referencia": "d033b34a",
+                "dia": "VIERNES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 143000,
+                "valor_coche": 0,
+                "precio_neto": 143000,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39608 | DIA DE FIESTA:  | LICENCIA TAXI EN VENTA BARCELONA | LICENCA TAXI EN VENTA BARCELONA- VIERNES IMPAR- SIN COCHE | Precio:  | 143.000 | ..."
+            },
+            {
+                "id": 519369007,
                 "fuente": "GARCIA_BCN",
                 "referencia": "1b15e9f7",
                 "dia": "VIERNES IMPAR",
@@ -1459,7 +1513,271 @@
                 "raw": "LICENCIA TAXI VIERNES IMPAR | 143000 € | SIN VEHICULO"
             },
             {
-                "id": 395988671,
+                "id": 867049148,
+                "fuente": "STAC",
+                "referencia": "1074",
+                "dia": "JUEVES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 145000,
+                "valor_coche": 0,
+                "precio_neto": 145000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1074 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 145.000€ | RESERVADA"
+            },
+            {
+                "id": 973238405,
+                "fuente": "STAC",
+                "referencia": "1031",
+                "dia": "VIERNES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 148000,
+                "valor_coche": 0,
+                "precio_neto": 148000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1031 VIERNES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 148.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 665510848,
+                "fuente": "STAC",
+                "referencia": "1095",
+                "dia": "MIERCOLES IMPAR",
+                "modelo": "DACIA JOGGER",
+                "precio_total": 160000,
+                "valor_coche": 11099,
+                "precio_neto": 148901,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1095 MIÉRCOLES IMPAR |  | Se vende licencia con vehículo Dacia Jogger Gasolina/GLP y cambio MANUAL con 3 años de antigüedad y 119000km. Di..."
+            },
+            {
+                "id": 556590008,
+                "fuente": "STAC",
+                "referencia": "1056",
+                "dia": "VIERNES IMPAR",
+                "modelo": "DACIA JOGGER",
+                "precio_total": 157000,
+                "valor_coche": 7836,
+                "precio_neto": 149164,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1056 VIERNES IMPAR |  | Se vende licencia con vehículo Dacia Jogger Gasolina/GLP y cambio MANUAL con 3 años de antigüedad y 280000km. Disp..."
+            },
+            {
+                "id": 528864051,
+                "fuente": "STAC",
+                "referencia": "1069",
+                "dia": "VIERNES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 150000,
+                "valor_coche": 0,
+                "precio_neto": 150000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1069 VIERNES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 150.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 27977086,
+                "fuente": "STAC",
+                "referencia": "1063",
+                "dia": "VIERNES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 150000,
+                "valor_coche": 0,
+                "precio_neto": 150000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1063 VIERNES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 150.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 618323313,
+                "fuente": "STAC",
+                "referencia": "1030",
+                "dia": "JUEVES PAR",
+                "modelo": "DACIA JOGGER",
+                "precio_total": 165000,
+                "valor_coche": 14071,
+                "precio_neto": 150929,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1030 JUEVES PAR |  | Se vende licencia con vehículo Dacia Jogger Gasolina/GLP, cambio MANUAL, en GARANTIA hasta marzo 2027 con 2 años de a..."
+            },
+            {
+                "id": 210849608,
+                "fuente": "SOLANO",
+                "referencia": "824a2085",
+                "dia": "JUEVES PAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 160000,
+                "valor_coche": 7205,
+                "precio_neto": 152795,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39605 | DIA DE FIESTA:  | JUEVES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-JUEVES PAR CON TOYOTA COROLLA SEDAN..."
+            },
+            {
+                "id": 36684738,
+                "fuente": "SOLANO",
+                "referencia": "a22fe9d9",
+                "dia": "MIERCOLES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 153000,
+                "valor_coche": 0,
+                "precio_neto": 153000,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39567 | DIA DE FIESTA:  | MIERCOLES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-MIERCOLES PAR-SIN COCHE-DISPONIB..."
+            },
+            {
+                "id": 914115227,
+                "fuente": "SOLANO",
+                "referencia": "31fe0b40",
+                "dia": "JUEVES IMPAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 162000,
+                "valor_coche": 8806,
+                "precio_neto": 153194,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39625 | DIA DE FIESTA:  | JUEVES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-JUEVES IMPAR-TOYOTA COROLLA SEDAN..."
+            },
+            {
+                "id": 766034942,
+                "fuente": "STAC",
+                "referencia": "1089",
+                "dia": "VIERNES IMPAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 175000,
+                "valor_coche": 21301,
+                "precio_neto": 153699,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1089 VIERNES IMPAR |  | Se vende licencia con vehículo Toyota Corolla Touring Híbrido, cambio automático, con 1 años de antigüedad y 70000..."
+            },
+            {
+                "id": 341800328,
+                "fuente": "STAC",
+                "referencia": "1091",
+                "dia": "VIERNES IMPAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 170000,
+                "valor_coche": 15678,
+                "precio_neto": 154322,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1091 VIERNES IMPAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN Híbrido, cambio automático con 2 años de antigüedad y 150000km..."
+            },
+            {
+                "id": 472241180,
+                "fuente": "STAC",
+                "referencia": "1084",
+                "dia": "VIERNES IMPAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 160000,
+                "valor_coche": 5360,
+                "precio_neto": 154640,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1084 VIERNES IMPAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN Híbrido, cambio automático con 5 años de antigüedad y 379000km..."
+            },
+            {
+                "id": 895852928,
+                "fuente": "STAC",
+                "referencia": "1035",
+                "dia": "VIERNES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 155000,
+                "valor_coche": 0,
+                "precio_neto": 155000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1035 VIERNES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 155.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 170606898,
+                "fuente": "STAC",
+                "referencia": "1087",
+                "dia": "VIERNES IMPAR",
+                "modelo": "DESCONOCIDO",
+                "precio_total": 160000,
+                "valor_coche": 4298,
+                "precio_neto": 155702,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1087 VIERNES IMPAR |  | Se vende licencia con vehículo SsangYong TRIVOLI-XLV con 3 años de antigüedad y 200000km. Disponibilidad: De inmed..."
+            },
+            {
+                "id": 994054793,
+                "fuente": "STAC",
+                "referencia": "1094",
+                "dia": "JUEVES IMPAR",
+                "modelo": "TOYOTA PRIUS",
+                "precio_total": 160000,
+                "valor_coche": 4103,
+                "precio_neto": 155897,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1094 JUEVES IMPAR |  | Se vende licencia con vehículo Toyota Prius Plus Híbrido, cambio automático, MOTOR NUEVO A LOS 400.000KM con 7 años..."
+            },
+            {
+                "id": 900272319,
+                "fuente": "STAC",
+                "referencia": "1051",
+                "dia": "JUEVES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 156000,
+                "valor_coche": 0,
+                "precio_neto": 156000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1051 JUEVES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 156.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 65223484,
+                "fuente": "STAC",
+                "referencia": "1093",
+                "dia": "MIERCOLES PAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 183000,
+                "valor_coche": 26530,
+                "precio_neto": 156470,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1093 MIÉRCOLES PAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN Híbrido, cambio automático con 0 años de antigüedad y 35000km...."
+            },
+            {
+                "id": 672542212,
+                "fuente": "SOLANO",
+                "referencia": "eacc1090",
+                "dia": "MIERCOLES PAR",
+                "modelo": "TOYOTA PRIUS",
+                "precio_total": 162000,
+                "valor_coche": 5011,
+                "precio_neto": 156989,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39601 | DIA DE FIESTA:  | MIERCOLES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-MIERCOLES PAR CON TOYOTA PRIUS P..."
+            },
+            {
+                "id": 28053386,
+                "fuente": "SOLANO",
+                "referencia": "8366efb8",
+                "dia": "VIERNES IMPAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 163000,
+                "valor_coche": 5342,
+                "precio_neto": 157658,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39557 | DIA DE FIESTA:  | VIERNES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-VIERNES IMPAR-TOYOTA COROLLA SED..."
+            },
+            {
+                "id": 156044074,
+                "fuente": "STAC",
+                "referencia": "1028",
+                "dia": "MARTES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 158000,
+                "valor_coche": 0,
+                "precio_neto": 158000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1028 MARTES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 158.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 855169251,
+                "fuente": "SOLANO",
+                "referencia": "9299e6d1",
+                "dia": "JUEVES IMPAR",
+                "modelo": "TOYOTA CAMRY",
+                "precio_total": 168000,
+                "valor_coche": 9089,
+                "precio_neto": 158911,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39546 | DIA DE FIESTA:  | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-JUEVES IMPAR-TOYOTA CAMRY DE NOV 2019-335.000 KM..."
+            },
+            {
+                "id": 157976353,
                 "fuente": "GARCIA_BCN",
                 "referencia": "55c5c6e6",
                 "dia": "MARTES PAR",
@@ -1471,7 +1789,115 @@
                 "raw": "LICENCIA TAXI MARTES PAR | 178000 € | TESLA MODEL 3 DEL AÑO 2021"
             },
             {
-                "id": 196963438,
+                "id": 920920403,
+                "fuente": "STAC",
+                "referencia": "1034",
+                "dia": "VIERNES PAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 177000,
+                "valor_coche": 17195,
+                "precio_neto": 159805,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1034 VIERNES PAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN Híbrido, cambio automático con 2 años de antigüedad y 100000km. ..."
+            },
+            {
+                "id": 583755957,
+                "fuente": "STAC",
+                "referencia": "1047",
+                "dia": "MIERCOLES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 160000,
+                "valor_coche": 0,
+                "precio_neto": 160000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1047 MIÉRCOLES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 160.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 504563626,
+                "fuente": "STAC",
+                "referencia": "1086",
+                "dia": "MARTES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 160000,
+                "valor_coche": 0,
+                "precio_neto": 160000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1086 MARTES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 160.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 583886730,
+                "fuente": "STAC",
+                "referencia": "1092",
+                "dia": "MIERCOLES IMPAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 180000,
+                "valor_coche": 19873,
+                "precio_neto": 160127,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1092 MIÉRCOLES IMPAR |  | Se vende licencia con vehículo Toyota Corolla Touring Híbrido, cambio automático con 1 años de antigüedad y 1100..."
+            },
+            {
+                "id": 456897934,
+                "fuente": "STAC",
+                "referencia": "1003",
+                "dia": "VIERNES PAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 170000,
+                "valor_coche": 8915,
+                "precio_neto": 161085,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1003 VIERNES PAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN Híbrido, cambio automático con 4 años de antigüedad y 260000km. ..."
+            },
+            {
+                "id": 826407525,
+                "fuente": "SOLANO",
+                "referencia": "836b8733",
+                "dia": "LUNES PAR",
+                "modelo": "TOYOTA PRIUS",
+                "precio_total": 170000,
+                "valor_coche": 7934,
+                "precio_neto": 162066,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39623 | DIA DE FIESTA:  | LUNES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA- LUNES PAR CON TOYOTA PRIUS PLUS MAT..."
+            },
+            {
+                "id": 134442798,
+                "fuente": "STAC",
+                "referencia": "1076",
+                "dia": "JUEVES PAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 180000,
+                "valor_coche": 17802,
+                "precio_neto": 162198,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1076 JUEVES PAR |  | Se vende licencia con vehículo Toyota Corolla Touring Híbrido, cambio automático con 2 años de antigüedad y 80000km. ..."
+            },
+            {
+                "id": 146494646,
+                "fuente": "STAC",
+                "referencia": "992",
+                "dia": "VIERNES IMPAR",
+                "modelo": "VOLKSWAGEN CADDY",
+                "precio_total": 173000,
+                "valor_coche": 9768,
+                "precio_neto": 163232,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 992 VIERNES IMPAR |  | Se vende licencia con vehículo VOLKSWAGEN CADDY TDI 122CV cambio AUTOMÁTICO Adaptada PMR con 3.5 años de antigüedad..."
+            },
+            {
+                "id": 963424502,
+                "fuente": "STAC",
+                "referencia": "1072",
+                "dia": "VIERNES IMPAR",
+                "modelo": "DESCONOCIDO",
+                "precio_total": 167000,
+                "valor_coche": 3317,
+                "precio_neto": 163683,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1072 VIERNES IMPAR |  | Se vende licencia con vehículo SsangYong TRIVOLI-XLV Gasolina/GLP y cambio AUTOMÁTICO con 4 años de antigüedad y 2..."
+            },
+            {
+                "id": 329494174,
                 "fuente": "GARCIA_BCN",
                 "referencia": "a63610cc",
                 "dia": "MARTES IMPAR",
@@ -1481,13 +1907,193 @@
                 "precio_neto": 164339,
                 "url": "https://asesoriagarciabcn.com/compra-y-venta-de-licencias-de-taxi-en-barcelona/",
                 "raw": "LICENCIA TAXI MARTES IMPAR | 178000 € | TOYOTA COROLLA SEDAN DEL AÑO 2023 CON 137000KM"
+            },
+            {
+                "id": 423059565,
+                "fuente": "SOLANO",
+                "referencia": "b0c74a17",
+                "dia": "LUNES PAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 170000,
+                "valor_coche": 5528,
+                "precio_neto": 164472,
+                "url": "https://asesoriasolano.es/comprar-licencias/",
+                "raw": "Ref:  | 39599 | DIA DE FIESTA:  | LUNES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-LUNES PAR-TOYOTA COROLLA SEDAN JUNIO..."
+            },
+            {
+                "id": 952433229,
+                "fuente": "STAC",
+                "referencia": "1054",
+                "dia": "MIERCOLES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 165000,
+                "valor_coche": 0,
+                "precio_neto": 165000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1054 MIÉRCOLES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: A partir de FEBRERO | Precio: 165.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 255358757,
+                "fuente": "STAC",
+                "referencia": "1083",
+                "dia": "MIERCOLES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 165000,
+                "valor_coche": 0,
+                "precio_neto": 165000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1083 MIÉRCOLES PAR |  | Se vende licencia sin vehículo. Disponibilidad: A partir de finales de ENERO | Precio: 165.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 233215797,
+                "fuente": "STAC",
+                "referencia": "981",
+                "dia": "JUEVES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 165000,
+                "valor_coche": 0,
+                "precio_neto": 165000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 981 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato. Incluye 122 | Precio: 165.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 432110284,
+                "fuente": "STAC",
+                "referencia": "1012",
+                "dia": "MARTES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 165000,
+                "valor_coche": 0,
+                "precio_neto": 165000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1012 MARTES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 165.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 334570533,
+                "fuente": "STAC",
+                "referencia": "993",
+                "dia": "MIERCOLES IMPAR",
+                "modelo": "TOYOTA COROLLA",
+                "precio_total": 175000,
+                "valor_coche": 9354,
+                "precio_neto": 165646,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 993 MIERCOLES IMPAR |  | Se vende licencia con vehículo TOYOTA COROLLA SEDAN con 4 años de antigüedad y 240000km. Disponibilidad: De inmed..."
+            },
+            {
+                "id": 57184116,
+                "fuente": "STAC",
+                "referencia": "1053",
+                "dia": "JUEVES IMPAR",
+                "modelo": "TOYOTA PRIUS",
+                "precio_total": 170000,
+                "valor_coche": 4259,
+                "precio_neto": 165741,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1053 JUEVES IMPAR |  | Se vende licencia con vehículo Toyota Prius Plus Híbrido, cambio automático con 5 años de antigüedad y 510000km. Di..."
+            },
+            {
+                "id": 772906575,
+                "fuente": "STAC",
+                "referencia": "1041",
+                "dia": "MARTES IMPAR",
+                "modelo": "DACIA JOGGER",
+                "precio_total": 180000,
+                "valor_coche": 14082,
+                "precio_neto": 165918,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1041 MARTES IMPAR |  | Se vende licencia con vehículo Dacia Jogger Híbrido, cambio automático con 2 años de antigüedad y 76000km. Disponib..."
+            },
+            {
+                "id": 198268106,
+                "fuente": "STAC",
+                "referencia": "966",
+                "dia": "JUEVES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 167000,
+                "valor_coche": 0,
+                "precio_neto": 167000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 966 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 167.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 138160429,
+                "fuente": "STAC",
+                "referencia": "980",
+                "dia": "JUEVES IMPAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 168000,
+                "valor_coche": 0,
+                "precio_neto": 168000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 980 JUEVES IMPAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 168.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 289122582,
+                "fuente": "STAC",
+                "referencia": "1049",
+                "dia": "MARTES IMPAR",
+                "modelo": "DACIA JOGGER",
+                "precio_total": 180000,
+                "valor_coche": 11269,
+                "precio_neto": 168731,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1049 MARTES IMPAR |  | Se vende licencia con vehículo Dacia Jogger Híbrido, cambio automático con 2 años de antigüedad y 194000km. Disponi..."
+            },
+            {
+                "id": 315862948,
+                "fuente": "STAC",
+                "referencia": "1036",
+                "dia": "VIERNES IMPAR",
+                "modelo": "VOLKSWAGEN CADDY",
+                "precio_total": 185000,
+                "valor_coche": 16119,
+                "precio_neto": 168881,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1036 VIERNES IMPAR |  | Se vende licencia con vehículo VOLKSWAGEN CADDY TDI, cambio AUTOMÁTICO, adaptada a PMR con 3 años de antigüedad y ..."
+            },
+            {
+                "id": 949157506,
+                "fuente": "STAC",
+                "referencia": "962",
+                "dia": "MIERCOLES IMPAR",
+                "modelo": "DACIA JOGGER",
+                "precio_total": 180000,
+                "valor_coche": 10065,
+                "precio_neto": 169935,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 962 MIÉRCOLES IMPAR |  | Se vende licencia con vehículo Dacia Jogger Gasolina/GLP i cambio manual con 3 años de antigüedad y 170000km. Dis..."
+            },
+            {
+                "id": 505682313,
+                "fuente": "STAC",
+                "referencia": "1004",
+                "dia": "MARTES PAR",
+                "modelo": "SIN COCHE",
+                "precio_total": 170000,
+                "valor_coche": 0,
+                "precio_neto": 170000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1004 MARTES PAR |  | Se vende licencia sin vehículo. Disponibilidad: De inmediato | Precio: 170.000€ | + INFORMACIÓN"
+            },
+            {
+                "id": 652758714,
+                "fuente": "STAC",
+                "referencia": "1039",
+                "dia": "JUEVES PAR",
+                "modelo": "VOLKSWAGEN CADDY",
+                "precio_total": 210000,
+                "valor_coche": 34000,
+                "precio_neto": 176000,
+                "url": "https://bolsadelicenciasstac.cat",
+                "raw": "Referencia: 1039 JUEVES PAR |  | Se vende licencia con vehículo VOLKSWAGEN CADDY 2025 Híbrido, cambio automático, NUEVA A ESTRENAR, 6 PLAZAS (DURANTE ..."
             }
         ]
     },
     "analysis": {
         "mejor_dia_comprar": {
             "dia": "VIERNES IMPAR",
-            "precio_mediano": 143000
+            "precio_mediano": 154481
         },
         "por_fuente": [
             {
@@ -1496,10 +2102,24 @@
                 "mediana": 159365.0,
                 "minimo": 143000,
                 "maximo": 164339
+            },
+            {
+                "fuente": "SOLANO",
+                "ofertas": 10,
+                "mediana": 155091.5,
+                "minimo": 143000,
+                "maximo": 164472
+            },
+            {
+                "fuente": "STAC",
+                "ofertas": 38,
+                "mediana": 160063.5,
+                "minimo": 145000,
+                "maximo": 176000
             }
         ],
-        "outliers_eliminados": 0
+        "outliers_eliminados": 2
     },
-    "updated_at": "22/12/2026 15:47",
+    "updated_at": "22/12/2026 20:50",
     "version": "2.0"
 }
