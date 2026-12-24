@@ -1,40 +1,16 @@
 {
-  "fecha_generacion": "2026-12-24T15:35:30.177361+01:00",
+  "fecha_generacion": "2026-12-24T20:28:57.348158+01:00",
   "resumen": {
-    "precio_mercado": 158177,
-    "mediana_hoy": 156989,
-    "volumen": 13,
-    "fuentes_activas": 2,
-    "tendencia_7d": "-1.6%",
-    "volatilidad_7d": "0.6%"
+    "precio_mercado": 158652,
+    "mediana_hoy": 159365,
+    "volumen": 3,
+    "fuentes_activas": 1,
+    "tendencia_7d": "-0.1%",
+    "volatilidad_7d": "0.1%"
   },
   "ofertas_destacadas": [
     {
-      "id": 253606023,
-      "fuente": "SOLANO",
-      "referencia": "39757f54",
-      "dia": "JUEVES IMPAR",
-      "modelo": "SIN COCHE",
-      "precio_total": 143000,
-      "valor_coche": 0,
-      "precio_neto": 143000,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39620 | DIA DE FIESTA:  | JUEVES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCA TAXI EN VENTA BARCELONA- JUEVES IMPAR- SIN COCHE | LICENCI..."
-    },
-    {
-      "id": 981482823,
-      "fuente": "SOLANO",
-      "referencia": "d033b34a",
-      "dia": "VIERNES IMPAR",
-      "modelo": "SIN COCHE",
-      "precio_total": 143000,
-      "valor_coche": 0,
-      "precio_neto": 143000,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39608 | DIA DE FIESTA:  | LICENCIA TAXI EN VENTA BARCELONA | LICENCA TAXI EN VENTA BARCELONA- VIERNES IMPAR- SIN COCHE | Precio:  | 143.000 | ..."
-    },
-    {
-      "id": 251086025,
+      "id": 88204313,
       "fuente": "GARCIA_BCN",
       "referencia": "1b15e9f7",
       "dia": "VIERNES IMPAR",
@@ -44,6 +20,30 @@
       "precio_neto": 143000,
       "url": "https://asesoriagarciabcn.com/compra-y-venta-de-licencias-de-taxi-en-barcelona/",
       "raw": "LICENCIA TAXI VIERNES IMPAR | 143000 € | SIN VEHICULO"
+    },
+    {
+      "id": 140870559,
+      "fuente": "GARCIA_BCN",
+      "referencia": "55c5c6e6",
+      "dia": "MARTES PAR",
+      "modelo": "TESLA MODEL 3",
+      "precio_total": 178000,
+      "valor_coche": 18635,
+      "precio_neto": 159365,
+      "url": "https://asesoriagarciabcn.com/compra-y-venta-de-licencias-de-taxi-en-barcelona/",
+      "raw": "LICENCIA TAXI MARTES PAR | 178000 € | TESLA MODEL 3 DEL AÑO 2021"
+    },
+    {
+      "id": 394454009,
+      "fuente": "GARCIA_BCN",
+      "referencia": "a63610cc",
+      "dia": "MARTES IMPAR",
+      "modelo": "TOYOTA COROLLA",
+      "precio_total": 178000,
+      "valor_coche": 13661,
+      "precio_neto": 164339,
+      "url": "https://asesoriagarciabcn.com/compra-y-venta-de-licencias-de-taxi-en-barcelona/",
+      "raw": "LICENCIA TAXI MARTES IMPAR | 178000 € | TOYOTA COROLLA SEDAN DEL AÑO 2023 CON 137000KM"
     }
   ],
   "estadisticas_dia_descanso": [
@@ -53,28 +53,8 @@
       "es_mejor": true
     },
     {
-      "dia": "JUEVES PAR",
-      "precio_mediano": 152795,
-      "es_mejor": false
-    },
-    {
-      "dia": "JUEVES IMPAR",
-      "precio_mediano": 153194,
-      "es_mejor": false
-    },
-    {
-      "dia": "MIERCOLES PAR",
-      "precio_mediano": 154994,
-      "es_mejor": false
-    },
-    {
       "dia": "MARTES PAR",
       "precio_mediano": 159365,
-      "es_mejor": false
-    },
-    {
-      "dia": "LUNES PAR",
-      "precio_mediano": 163269,
       "es_mejor": false
     },
     {
@@ -90,42 +70,11 @@
       "mediana": 159365.0,
       "minimo": 143000,
       "maximo": 164339
-    },
-    {
-      "fuente": "SOLANO",
-      "ofertas": 10,
-      "mediana": 155091.5,
-      "minimo": 143000,
-      "maximo": 164472
     }
   ],
   "todas_ofertas": [
     {
-      "id": 253606023,
-      "fuente": "SOLANO",
-      "referencia": "39757f54",
-      "dia": "JUEVES IMPAR",
-      "modelo": "SIN COCHE",
-      "precio_total": 143000,
-      "valor_coche": 0,
-      "precio_neto": 143000,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39620 | DIA DE FIESTA:  | JUEVES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCA TAXI EN VENTA BARCELONA- JUEVES IMPAR- SIN COCHE | LICENCI..."
-    },
-    {
-      "id": 981482823,
-      "fuente": "SOLANO",
-      "referencia": "d033b34a",
-      "dia": "VIERNES IMPAR",
-      "modelo": "SIN COCHE",
-      "precio_total": 143000,
-      "valor_coche": 0,
-      "precio_neto": 143000,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39608 | DIA DE FIESTA:  | LICENCIA TAXI EN VENTA BARCELONA | LICENCA TAXI EN VENTA BARCELONA- VIERNES IMPAR- SIN COCHE | Precio:  | 143.000 | ..."
-    },
-    {
-      "id": 251086025,
+      "id": 88204313,
       "fuente": "GARCIA_BCN",
       "referencia": "1b15e9f7",
       "dia": "VIERNES IMPAR",
@@ -137,79 +86,7 @@
       "raw": "LICENCIA TAXI VIERNES IMPAR | 143000 € | SIN VEHICULO"
     },
     {
-      "id": 473793469,
-      "fuente": "SOLANO",
-      "referencia": "824a2085",
-      "dia": "JUEVES PAR",
-      "modelo": "TOYOTA COROLLA",
-      "precio_total": 160000,
-      "valor_coche": 7205,
-      "precio_neto": 152795,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39605 | DIA DE FIESTA:  | JUEVES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-JUEVES PAR CON TOYOTA COROLLA SEDAN..."
-    },
-    {
-      "id": 172028666,
-      "fuente": "SOLANO",
-      "referencia": "a22fe9d9",
-      "dia": "MIERCOLES PAR",
-      "modelo": "SIN COCHE",
-      "precio_total": 153000,
-      "valor_coche": 0,
-      "precio_neto": 153000,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39567 | DIA DE FIESTA:  | MIERCOLES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-MIERCOLES PAR-SIN COCHE-DISPONIB..."
-    },
-    {
-      "id": 673222797,
-      "fuente": "SOLANO",
-      "referencia": "31fe0b40",
-      "dia": "JUEVES IMPAR",
-      "modelo": "TOYOTA COROLLA",
-      "precio_total": 162000,
-      "valor_coche": 8806,
-      "precio_neto": 153194,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39625 | DIA DE FIESTA:  | JUEVES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-JUEVES IMPAR-TOYOTA COROLLA SEDAN..."
-    },
-    {
-      "id": 258924184,
-      "fuente": "SOLANO",
-      "referencia": "eacc1090",
-      "dia": "MIERCOLES PAR",
-      "modelo": "TOYOTA PRIUS",
-      "precio_total": 162000,
-      "valor_coche": 5011,
-      "precio_neto": 156989,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39601 | DIA DE FIESTA:  | MIERCOLES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-MIERCOLES PAR CON TOYOTA PRIUS P..."
-    },
-    {
-      "id": 142345862,
-      "fuente": "SOLANO",
-      "referencia": "8366efb8",
-      "dia": "VIERNES IMPAR",
-      "modelo": "TOYOTA COROLLA",
-      "precio_total": 163000,
-      "valor_coche": 5342,
-      "precio_neto": 157658,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39557 | DIA DE FIESTA:  | VIERNES IMPAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-VIERNES IMPAR-TOYOTA COROLLA SED..."
-    },
-    {
-      "id": 905331905,
-      "fuente": "SOLANO",
-      "referencia": "9299e6d1",
-      "dia": "JUEVES IMPAR",
-      "modelo": "TOYOTA CAMRY",
-      "precio_total": 168000,
-      "valor_coche": 9089,
-      "precio_neto": 158911,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39546 | DIA DE FIESTA:  | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-JUEVES IMPAR-TOYOTA CAMRY DE NOV 2019-335.000 KM..."
-    },
-    {
-      "id": 734010672,
+      "id": 140870559,
       "fuente": "GARCIA_BCN",
       "referencia": "55c5c6e6",
       "dia": "MARTES PAR",
@@ -221,19 +98,7 @@
       "raw": "LICENCIA TAXI MARTES PAR | 178000 € | TESLA MODEL 3 DEL AÑO 2021"
     },
     {
-      "id": 131700014,
-      "fuente": "SOLANO",
-      "referencia": "836b8733",
-      "dia": "LUNES PAR",
-      "modelo": "TOYOTA PRIUS",
-      "precio_total": 170000,
-      "valor_coche": 7934,
-      "precio_neto": 162066,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39623 | DIA DE FIESTA:  | LUNES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA- LUNES PAR CON TOYOTA PRIUS PLUS MAT..."
-    },
-    {
-      "id": 513041578,
+      "id": 394454009,
       "fuente": "GARCIA_BCN",
       "referencia": "a63610cc",
       "dia": "MARTES IMPAR",
@@ -243,18 +108,6 @@
       "precio_neto": 164339,
       "url": "https://asesoriagarciabcn.com/compra-y-venta-de-licencias-de-taxi-en-barcelona/",
       "raw": "LICENCIA TAXI MARTES IMPAR | 178000 € | TOYOTA COROLLA SEDAN DEL AÑO 2023 CON 137000KM"
-    },
-    {
-      "id": 526410556,
-      "fuente": "SOLANO",
-      "referencia": "b0c74a17",
-      "dia": "LUNES PAR",
-      "modelo": "TOYOTA COROLLA",
-      "precio_total": 170000,
-      "valor_coche": 5528,
-      "precio_neto": 164472,
-      "url": "https://asesoriasolano.es/comprar-licencias/",
-      "raw": "Ref:  | 39599 | DIA DE FIESTA:  | LUNES PAR | LICENCIA TAXI EN VENTA BARCELONA | LICENCIA TAXI EN VENTA BARCELONA-LUNES PAR-TOYOTA COROLLA SEDAN JUNIO..."
     }
   ]
 }
